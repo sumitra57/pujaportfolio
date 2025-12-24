@@ -1,0 +1,11 @@
+<script>
+function showProject(id) {
+  const allProjects = document.querySelectorAll(".project-details");
+
+  allProjects.forEach(project => {
+    project.style.display = "none";
+  });
+
+  document.getElementById(id).style.display = "block";
+}
+</script>
